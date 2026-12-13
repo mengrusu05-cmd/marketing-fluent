@@ -1,6 +1,6 @@
-// Marketing Fluent V1.0.82 - cache-first normal navigation and recoverable manual update.
-const CACHE='marketing-fluent-v1-0-82-production-20261125';
-const APP_FILES=['./','./index.html','./manifest.webmanifest','./marketing-fluent-icon.svg','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
+// Marketing Fluent V1.0.86 - cache-first normal navigation and recoverable manual update.
+const CACHE='marketing-fluent-v1-0-86-production-20261213';
+const APP_FILES=['./','./index.html','./fluent-natural-speech-v2.js','./manifest.webmanifest','./fluent-voice-worker-v2.js','./fluent-voice-pronunciations-v2.json','./fluent-voice-en-int4-v2.onnx','./fluent-voice-female-styles-v2.f32','./fluent-voice-runtime-v2.js','./fluent-voice-wasm-loader-v2.js','./fluent-voice-runtime-v2.wasm','./marketing-fluent-icon.svg','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(
  caches.open(CACHE).then(c=>c.addAll(APP_FILES.map(file=>new Request(new URL(file,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())
 ));
